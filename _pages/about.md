@@ -102,6 +102,10 @@ From May to November 2019, I worked as RA in [Sichuan Provincial Key Laboratory 
    **Haoxiang Luo**, Kun Yang, Qi Huang, Marco Aiello, Schahram Dustdar                          
    _IEEE Transactions on Sustainable Computing (TSUSC)_, under review | [paper](https://arxiv.org/abs/2508.04015)
 
+1. VA-Sync: Incremental Value-Aware Process-Level Consensus for Reliable LLM-Agent Service Collaboration             
+   Runze Zheng, **Haoxiang Luo**, Senyi Li, Zhengyi Cheng, Long Luo, Gang Sun, Hongfang Yu, Schahram Dustdar                          
+   _IEEE Transactions on Services Computing (TSC)_, 2026 | [paper](https://ieeexplore.ieee.org/document/11793881)
+
 1. Knowledge-Driven Reasoning for Mobile Agentic AI: Concepts, Approaches, and Directions                             
    Guanyuan Liu, Changyuan Zhao, Yinqiu Liu, **Haoxiang Luo**, Biplab Sikdar                         
    _IEEE Wireless Communications Magazine (WCM)_, 2026 | [paper](https://ieeexplore.ieee.org/document/11711045)
