@@ -42,6 +42,8 @@ At this moment, my research interests are Blockchain, Internet of Things, Networ
 
 2024 IEEE Globecom Travel Grant
 
+2026 CCF ChinaNet AI Agent Network Innovation Challenge First Prize
+
 5 ESI Highly Cited Papers and 2 ESI Hot Papers
 
 
