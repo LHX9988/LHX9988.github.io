@@ -230,6 +230,10 @@ From May to November 2019, I worked as RA in [Sichuan Provincial Key Laboratory 
    _IEEE ACCESS_, 2021 | [paper](https://ieeexplore.ieee.org/abstract/document/9364996)
 
 ## Conference Papers:
+1. Query-Aware Temporal Evidence Prefetching to Support Communication-Efficient Video AIoT Reasoning                    
+   Guangyuan Liu, Dusit Niyato, Dong In Kim, Shiwen Mao, **Haoxiang Luo**, Yinqiu Liu,         
+   _ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)_,  2026 | [paper](https://dl.acm.org/doi/10.1145/3842721.3850114)
+   
 1. SmartCCL: Learn to Schedule Near-Optimal Collective Communication for GPU Clusters               
    Runze Zheng, Long Luo, Jingzhao Xie,  **Haoxiang Luo**, Hongfang Yu        
    _IEEE International Conference on Sensing, Communication, and Networking (SECON)_,  2026 | [paper](https://ieeexplore.ieee.org/document/11579060)
