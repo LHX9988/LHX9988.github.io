@@ -20,7 +20,7 @@ At this moment, my research interests are Blockchain, Internet of Things, Networ
 
 2025-2026 Standford World's ToP 2% Scientist
 
-2026 Best Young Editor Award, Journal of Communications and Information Networks
+2026 Best Young Editor Award of Journal of Communications and Information Networks
 
 2026 IEEE ICCT Young Scholar Award
 
