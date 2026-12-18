@@ -94,10 +94,6 @@ From May to November 2019, I worked as RA in [Sichuan Provincial Key Laboratory 
    Runze Zheng, Yuqing Zheng, Zhengyi Cheng, Long Luo, **Haoxiang Luo***, Gang Sun, Hongfang Yu                        
    _IEEE Transactions on Services Computing (TSC)_, under review | [paper](https://arxiv.org/abs/2601.02021)
    
-1. Wireless Copilot: An AI-Powered Partner for Navigating Next-Generation Wireless Complexity                        
-   **Haoxiang Luo**, Ruichen Zhang, Yinqiu Liu, Gang Sun, Hongfang Yu, Dong In Kim                      
-   _IEEE Wireless Communications Magazine (WCM)_, under review | [paper](https://arxiv.org/abs/2512.18582)
-   
 1. Secure Multi-LLM Agentic AI and Agentification for Edge General Intelligence by Zero-Trust: A Survey                      
    Yinqiu Liu, Ruichen Zhang, **Haoxiang Luo**, Yijing Lin, Geng Sun, Dusit Niyato, Hongyang Du, Zehui Xiong, Yonggang Wen, Abbas Jamalipour, Dong In Kim, Ping Zhang               
    _ACM Computing Surveys (CSUR)_, under review | [paper](https://arxiv.org/abs/2508.19870)
@@ -106,6 +102,10 @@ From May to November 2019, I worked as RA in [Sichuan Provincial Key Laboratory 
    **Haoxiang Luo**, Kun Yang, Qi Huang, Marco Aiello, Schahram Dustdar                          
    _IEEE Transactions on Sustainable Computing (TSUSC)_, under review | [paper](https://arxiv.org/abs/2508.04015)
 
+1. Wireless Copilot: An AI-Powered Partner for Navigating Next-Generation Wireless Complexity                        
+   **Haoxiang Luo**, Ruichen Zhang, Yinqiu Liu, Gang Sun, Hongfang Yu, Dong In Kim                      
+   _IEEE Wireless Communications Magazine (WCM)_, 2026 | [paper](https://ieeexplore.ieee.org/document/11849702)
+   
 1. VA-Sync: Incremental Value-Aware Process-Level Consensus for Reliable LLM-Agent Service Collaboration             
    Runze Zheng, **Haoxiang Luo**, Senyi Li, Zhengyi Cheng, Long Luo, Gang Sun, Hongfang Yu, Schahram Dustdar                          
    _IEEE Transactions on Services Computing (TSC)_, 2026 | [paper](https://ieeexplore.ieee.org/document/11793881)
