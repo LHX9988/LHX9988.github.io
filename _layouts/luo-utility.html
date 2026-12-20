@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | Haoxiang Luo</title>
+  {% if page.sitemap == false %}<meta name="robots" content="noindex">{% endif %}
+  <link rel="icon" href="/assets/luo/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/luo/style.css">
+  <script>
+    try {
+      if (localStorage.getItem('hl-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (_) {}
+  </script>
+  <style>
+    .directory {width:min(34rem,88%);margin:clamp(2rem,9vh,6rem) auto}
+    .directory .brand {width:fit-content; margin-bottom:clamp(2.2rem,6vh,4rem)}
+    .directory h1 {font-size:clamp(2.1rem,7vw,3.25rem);margin-bottom:1rem}
+    .directory ul {list-style:none;margin-top:1.6rem;border-bottom:1px solid var(--rule)}
+    .directory li {border-top:1px solid var(--rule)}
+    .directory li a {display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.95rem .15rem;font-weight:530}
+    .directory li a::after {content:"→";font-size:1.25rem;line-height:1}
+  </style>
+</head>
+<body>
+  <main class="directory">
+    <a class="brand" href="/"><img src="/assets/luo/mark.svg" width="35" height="35" alt="">Haoxiang Luo</a>
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+  </main>
+</body>
+</html>

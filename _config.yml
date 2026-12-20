@@ -11,10 +11,10 @@ locale                   : "en-US"
 title                    : "Haoxiang Luo (罗皓翔) / Personal Homepage"
 title_separator          : "-"
 name                     : &name "Haoxiang Luo (罗皓翔)"
-description              : &description "a second year candidate from University of Electronic Science and Technology of China"
-url                      : https://LHX9988.github.io
+description              : &description "Haoxiang Luo is a Research Fellow at Nanyang Technological University, Singapore. His research covers wireless networks, trustworthy AI agents, blockchain and energy-aware computing."
+url                      : https://lhx9988.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "LHX9988/LHX.github.io"
+repository               : "LHX9988/LHX9988.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,11 +24,11 @@ author:
   avatar           : "LHX.png"
   name             : "Haoxiang Luo"
   pronouns         : #"she/her"  
-  bio              : 
-  location         : "Chengdu, China"
-  employer         : "UESTC"
+  bio              : "Research Fellow"
+  location         : "Singapore"
+  employer         : "Nanyang Technological University"
   uri              : 
-  email            : "lhx991115@163.com" 
+  email            : "haoxiang.luo@ntu.edu.sg"
 
   # Academic websites
   arxiv            : 
@@ -145,7 +145,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -170,6 +169,72 @@ exclude:
   - package.json
   - tmp
   - vendor
+  # Retired Academic Pages archives and examples. Keep _pages/about.html active.
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  # Sample records only. Other posts, collections and new PDF files can still be published.
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
+  - _portfolio/portfolio-1.md
+  - _portfolio/portfolio-2.html
+  - _publications/2010-10-01-paper-title-number-2.md
+  - _publications/2015-10-01-paper-title-number-3.md
+  - _publications/2024-02-17-paper-title-number-4.md
+  - _talks/2012-03-01-talk-1.md
+  - _talks/2013-03-01-tutorial-1.md
+  - _talks/2014-02-01-talk-2.md
+  - _talks/2014-03-01-talk-3.md
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  # Old personal bibliography. Keep the source. The homepage uses _data/luo_works.yml.
+  - _publications/2009-10-01-paper-title-number-1.md
+  # Template tools, draft and sample metadata.
+  - CONTRIBUTING.md
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - _drafts/post-draft.md
+  - _data/authors.yml
+  - _data/comments
+  # Template images. Keep the personal originals and all assets/luo files.
+  - images/3953273590_704e3899d5_m.jpg
+  - images/500x300.png
+  - images/bio-photo-2.jpg
+  - images/bio-photo.jpg
+  - images/browserconfig.xml
+  - images/editing-talk.png
+  - images/favicon.ico
+  - images/foo-bar-identity-th.jpg
+  - images/foo-bar-identity.jpg
+  - images/image-alignment-1200x4002.jpg
+  - images/image-alignment-150x150.jpg
+  - images/image-alignment-300x200.jpg
+  - images/image-alignment-580x300.jpg
+  - images/manifest.json
+  - images/mstile-144x144.png
+  - images/mstile-150x150.png
+  - images/mstile-310x150.png
+  - images/mstile-310x310.png
+  - images/mstile-70x70.png
+  - images/paragraph-indent.png
+  - images/paragraph-no-indent.png
+  - images/profile.png
+  - images/safari-pinned-tab.svg
+  - images/site-logo.png
 keep_files:
   - .git
   - .svn
@@ -296,6 +361,7 @@ whitelist:
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
+  - jekyll-redirect-from
   - jemoji
 
 
