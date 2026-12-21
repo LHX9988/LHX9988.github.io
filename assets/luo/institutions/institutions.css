@@ -1,0 +1,115 @@
+/* University and employer marks. Only the three lists with .institution-list use this layout. */
+#experience .institution-list {
+  --mark-width: 6rem;
+  --mark-height: 3.85rem;
+  gap: 0;
+  margin: .05rem 0 1.15rem;
+}
+#experience .institution-list > li {
+  display: grid;
+  grid-template-columns: var(--mark-width) minmax(0, 1fr) auto;
+  grid-template-areas: "mark title date" "mark description description";
+  align-items: start;
+  gap: .2rem 1.15rem;
+  padding: 1.1rem 0;
+  break-inside: avoid;
+}
+#experience .institution-list > li:first-child { padding-top: .28rem; }
+#experience .institution-list > li:last-child { padding-bottom: .34rem; }
+#experience .institution-list > li + li { border-top: 1px solid var(--rule); }
+#experience .institution-list .date {
+  grid-area: date;
+  margin: .12rem 0 0;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+#experience .institution-name {
+  grid-area: title;
+  font-size: 1.08rem;
+  line-height: 1.42;
+  letter-spacing: -.016em;
+  overflow-wrap: anywhere;
+}
+#experience .institution-place {
+  display: inline-block;
+  color: var(--quiet);
+  font-weight: 440;
+  font-size: .925rem;
+  letter-spacing: normal;
+}
+#experience .institution-place::before {
+  content: "·";
+  margin-inline: .27em .5em;
+}
+#experience .institution-info {
+  grid-area: description;
+  line-height: 1.56;
+  overflow-wrap: anywhere;
+}
+#experience .institution-info p + p {
+  color: var(--quiet);
+  font-size: .94rem;
+  margin-top: .13rem;
+}
+#experience .institution-mark {
+  grid-area: mark;
+  display: grid;
+  place-items: center;
+  width: var(--mark-width);
+  height: var(--mark-height);
+  background: #fff;
+  border-radius: .55rem;
+  margin-top: .14rem;
+}
+#experience .institution-mark:not(.is-wide) {
+  width: var(--mark-height);
+  justify-self: center;
+  border-radius: 50%;
+  overflow: hidden;
+}
+#experience .institution-mark img {
+  display: block;
+  width: 100%;
+  height: var(--mark-height);
+  object-fit: contain;
+  padding: .2rem;
+}
+#experience .institution-mark.is-wide img { padding: .36rem; }
+/* The Glasgow partner image has the Chengdu (2013) and Hainan (2022) seals side by side.
+   Show only the complete Chengdu seal, preserving its original proportions. */
+#experience .chengdu-seal {
+  width: calc(var(--mark-height) - .45rem);
+  height: calc(var(--mark-height) - .45rem);
+  overflow: hidden;
+}
+#experience .chengdu-seal img {
+  width: auto;
+  height: 100%;
+  max-width: none;
+  padding: 0;
+}
+@media (max-width: 60rem) {
+  #experience .institution-list { --mark-width: 5.3rem; --mark-height: 3.6rem; }
+  #experience .institution-list > li { column-gap: .85rem; }
+}
+@media (max-width: 48rem) {
+  #experience .institution-list { --mark-width: 4.6rem; --mark-height: 3.25rem; }
+  #experience .institution-list > li {
+    grid-template-columns: var(--mark-width) minmax(0, 1fr);
+    grid-template-areas: "mark date" "mark title" "description description";
+    gap: .14rem .75rem;
+    padding: 1rem 0;
+  }
+  #experience .institution-list .date { font-size: .855rem; margin: 0; }
+  #experience .institution-name { font-size: 1.025rem; line-height: 1.35; }
+  #experience .institution-place { display: block; margin-top: .12rem; font-size: .9rem; }
+  #experience .institution-place::before { content: none; }
+  #experience .institution-mark { align-self: center; margin: 0; }
+  #experience .institution-mark.is-wide img { padding: .25rem; }
+  #experience .institution-info { margin-top: .34rem; font-size: .96rem; }
+  #experience .institution-info p + p { font-size: .91rem; }
+}
+@media print {
+  #experience .institution-list { --mark-width: 4.7rem; --mark-height: 3rem; }
+  #experience .institution-list > li { padding-block: .6rem; }
+}

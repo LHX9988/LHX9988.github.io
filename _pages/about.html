@@ -24,6 +24,7 @@ redirect_from:
     } catch (_) {}
   </script>
   <link rel="stylesheet" href="./assets/luo/style.css">
+  <link rel="stylesheet" href="./assets/luo/institutions/institutions.css">
   <style id="luo-visitor-style">
     #visitors{display:grid;grid-template-columns:minmax(15rem,0.85fr) minmax(0,1.55fr);gap:clamp(1.6rem,6vw,5rem);align-items:center;padding-top:3rem}
     #visitors h2{font-size:clamp(1.65rem,2.85vw,2.08rem)}
@@ -213,19 +214,58 @@ redirect_from:
       <h2 id="experience-title">Experience &amp; Education</h2>
       <details open>
         <summary>Academic appointments &amp; visits</summary>
-        <ul class="timeline">
+        <ul class="timeline institution-list">
           {% comment %}
-          <li><span class="date">Apr 2026–present</span><div><strong>Research Fellow</strong>, <a href="https://www.ntu.edu.sg/" target="_blank" rel="noopener">Nanyang Technological University</a>, Singapore, with Prof. <a href="https://scholar.google.com.hk/citations?user=T8sVhLMAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Dusit Niyato</a>.</div></li>
+          <li>
+            <span class="institution-mark is-wide" aria-hidden="true"><img src="./assets/luo/institutions/ntu.png" alt="" decoding="async"></span>
+            <span class="date">Apr 2026–present</span>
+            <div class="institution-name"><strong><a href="https://www.ntu.edu.sg/" target="_blank" rel="noopener">Nanyang Technological University</a></strong> <span class="institution-place">Singapore</span></div>
+            <div class="institution-info">
+              <p><strong>Research Fellow</strong>, with Prof. <a href="https://scholar.google.com.hk/citations?user=T8sVhLMAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Dusit Niyato</a>.</p>
+            </div>
+          </li>
           {% endcomment %}
-          <li><span class="date">May–Jun 2026</span><div><strong>Visiting Research Fellow</strong>, Department of Electrical and Computer Engineering, <a href="https://www.skku.edu/eng/index.do" target="_blank" rel="noopener">Sungkyunkwan University</a>, South Korea. Hosted by Prof. <a href="https://scholar.google.com.hk/citations?user=v2chr7kAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Dong In Kim</a> (IEEE Life Fellow, KAST Fellow and NAEK Member).</div></li>
-          <li><span class="date">May–Nov 2025</span><div><strong>Visiting Student</strong>, College of Computing and Data Science, Nanyang Technological University, Singapore. Hosted by Prof. <a href="https://scholar.google.com.hk/citations?user=T8sVhLMAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Dusit Niyato</a> (IEEE Fellow).</div></li>
+          <li>
+            <span class="institution-mark" aria-hidden="true"><img src="./assets/luo/institutions/skku.svg" alt="" decoding="async"></span>
+            <span class="date">May–Jun 2026</span>
+            <div class="institution-name"><strong><a href="https://www.skku.edu/eng/index.do" target="_blank" rel="noopener">Sungkyunkwan University</a></strong> <span class="institution-place">South Korea</span></div>
+            <div class="institution-info">
+              <p><strong>Visiting Research Fellow</strong>, Department of Electrical and Computer Engineering.</p>
+              <p>Hosted by Prof. <a href="https://scholar.google.com.hk/citations?user=v2chr7kAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Dong In Kim</a> (IEEE Life Fellow, KAST Fellow and NAEK Member).</p>
+            </div>
+          </li>
+          <li>
+            <span class="institution-mark is-wide" aria-hidden="true"><img src="./assets/luo/institutions/ntu.png" alt="" decoding="async"></span>
+            <span class="date">May–Nov 2025</span>
+            <div class="institution-name"><strong><a href="https://www.ntu.edu.sg/" target="_blank" rel="noopener">Nanyang Technological University</a></strong> <span class="institution-place">Singapore</span></div>
+            <div class="institution-info">
+              <p><strong>Visiting Student</strong>, College of Computing and Data Science.</p>
+              <p>Hosted by Prof. <a href="https://scholar.google.com.hk/citations?user=T8sVhLMAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Dusit Niyato</a> (IEEE Fellow).</p>
+            </div>
+          </li>
         </ul>
       </details>
       <details>
         <summary>Education</summary>
-        <ul class="timeline">
-          <li><span class="date">2021–2025</span><div><strong>Ph.D. in Information and Communication Engineering</strong>, <a href="https://www.sice.uestc.edu.cn/" target="_blank" rel="noopener">School of Information and Communication Engineering</a>, University of Electronic Science and Technology of China (<a href="https://www.uestc.edu.cn/" target="_blank" rel="noopener">UESTC</a>), Chengdu, China. Advised by Prof. <a href="https://scholar.google.com.hk/citations?user=GmEdMqwAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Hongfang Yu</a> and Prof. <a href="https://scholar.google.com.hk/citations?user=aUPwLyYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Gang Sun</a>.</div></li>
-          <li><span class="date">2017–2021</span><div><strong>B.Eng. in Communication Engineering</strong>, <a href="https://www.gla.uestc.edu.cn/" target="_blank" rel="noopener">Glasgow College, UESTC</a>, a joint program with the <a href="https://www.gla.ac.uk/" target="_blank" rel="noopener">University of Glasgow</a>, UK. Advised by Prof. <a href="https://baike.baidu.com/item/%E9%99%88%E4%BC%9F%E5%BB%BA/10235124" target="_blank" rel="noopener">Weijian Chen</a>.</div></li>
+        <ul class="timeline institution-list">
+          <li>
+            <span class="institution-mark" aria-hidden="true"><img src="./assets/luo/institutions/uestc.jpg" alt="" decoding="async"></span>
+            <span class="date">2021–2025</span>
+            <div class="institution-name"><strong><a href="https://www.uestc.edu.cn/" target="_blank" rel="noopener">University of Electronic Science and Technology of China (UESTC)</a></strong> <span class="institution-place">Chengdu, China</span></div>
+            <div class="institution-info">
+              <p><strong>Ph.D. in Information and Communication Engineering</strong>, <a href="https://www.sice.uestc.edu.cn/" target="_blank" rel="noopener">School of Information and Communication Engineering</a>.</p>
+              <p>Advised by Prof. <a href="https://scholar.google.com.hk/citations?user=GmEdMqwAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Hongfang Yu</a> and Prof. <a href="https://scholar.google.com.hk/citations?user=aUPwLyYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Gang Sun</a>.</p>
+            </div>
+          </li>
+          <li>
+            <span class="institution-mark" aria-hidden="true"><span class="chengdu-seal"><img src="./assets/luo/institutions/glasgow-college.jpg" alt="" decoding="async"></span></span>
+            <span class="date">2017–2021</span>
+            <div class="institution-name"><strong><a href="https://www.gla.uestc.edu.cn/" target="_blank" rel="noopener">Glasgow College, UESTC</a></strong> <span class="institution-place">Chengdu, China</span></div>
+            <div class="institution-info">
+              <p><strong>B.Eng. in Communication Engineering</strong>, a joint program with the <a href="https://www.gla.ac.uk/" target="_blank" rel="noopener">University of Glasgow</a>, UK.</p>
+              <p>Advised by Prof. <a href="https://baike.baidu.com/item/%E9%99%88%E4%BC%9F%E5%BB%BA/10235124" target="_blank" rel="noopener">Weijian Chen</a>.</p>
+            </div>
+          </li>
         </ul>
       </details>
       <details>
@@ -238,10 +278,31 @@ redirect_from:
       </details>
       <details>
         <summary>Research assistantships</summary>
-        <ul class="timeline">
-          <li><span class="date">May–Jul 2022</span><div><strong>Siemens Ltd., China</strong>, Chengdu Branch. Edge computing for the Industrial Internet of Things.</div></li>
-          <li><span class="date">Jul–Dec 2020</span><div><strong><a href="https://www.tsinghua-eiri.org/" target="_blank" rel="noopener">Tsinghua Sichuan Energy Internet Research Institute</a></strong>. Vehicle-to-grid (V2G) systems with Dr. <a href="https://www.tsinghua-eiri.org/talents.aspx?t=52" target="_blank" rel="noopener">Wei Xiao</a>.</div></li>
-          <li><span class="date">May–Nov 2019</span><div><strong><a href="http://www.uestcwams.com/" target="_blank" rel="noopener">Sichuan Provincial Key Laboratory of Power System Wide-Area Measurement and Control</a></strong>. Energy Internet research with Prof. <a href="https://scholar.google.com.hk/citations?user=MIvhPlYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Qi Huang</a> (IEEE Fellow).</div></li>
+        <ul class="timeline institution-list">
+          <li>
+            <span class="institution-mark is-wide" aria-hidden="true"><img src="./assets/luo/institutions/siemens.png" alt="" decoding="async"></span>
+            <span class="date">May–Jul 2022</span>
+            <div class="institution-name"><strong>Siemens Ltd., China</strong> <span class="institution-place">Chengdu Branch</span></div>
+            <div class="institution-info">
+              <p>Edge computing for the Industrial Internet of Things.</p>
+            </div>
+          </li>
+          <li>
+            <span class="institution-mark" aria-hidden="true"><img src="./assets/luo/institutions/tsinghua-eiri.png" alt="" decoding="async"></span>
+            <span class="date">Jul–Dec 2020</span>
+            <div class="institution-name"><strong><a href="https://www.tsinghua-eiri.org.cn/" target="_blank" rel="noopener">Tsinghua Sichuan Energy Internet Research Institute</a></strong></div>
+            <div class="institution-info">
+              <p>Vehicle-to-grid (V2G) systems with Dr. <a href="https://www.tsinghua-eiri.org.cn/talents.aspx?t=52" target="_blank" rel="noopener">Wei Xiao</a>.</p>
+            </div>
+          </li>
+          <li>
+            <span class="institution-mark" aria-hidden="true"><img src="./assets/luo/institutions/uestc.jpg" alt="" decoding="async"></span>
+            <span class="date">May–Nov 2019</span>
+            <div class="institution-name"><strong><a href="http://www.uestcwams.com/" title="低碳智慧电力能源系统四川省重点实验室" target="_blank" rel="noopener">Low Carbon Intelligent Power and Energy System Key Laboratory of Sichuan Province</a></strong> <span class="institution-place">UESTC</span></div>
+            <div class="institution-info">
+              <p>Energy Internet research with Prof. <a href="https://scholar.google.com.hk/citations?user=MIvhPlYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Qi Huang</a> (IEEE Fellow).</p>
+            </div>
+          </li>
         </ul>
       </details>
     </section>
