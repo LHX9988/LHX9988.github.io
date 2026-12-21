@@ -24,6 +24,23 @@ redirect_from:
     } catch (_) {}
   </script>
   <link rel="stylesheet" href="./assets/luo/style.css">
+  <style id="luo-visitor-style">
+    #visitors{display:grid;grid-template-columns:minmax(15rem,0.85fr) minmax(0,1.55fr);gap:clamp(1.6rem,6vw,5rem);align-items:center;padding-top:3rem}
+    #visitors h2{font-size:clamp(1.65rem,2.85vw,2.08rem)}
+    #visitors p{font-size:.94rem;line-height:1.65;color:var(--quiet);margin-top:.75rem;max-width:34ch}
+    #visitors .visitor-policy{font-size:.82rem;margin-top:.9rem}
+    #visitors .visitor-target{text-align:center;line-height:1.5;min-width:0}
+    #visitors .visitor-target a{display:inline-block;width:min(100%,600px);vertical-align:middle}
+    #visitors .visitor-target img{display:block;width:100%;height:auto;aspect-ratio:auto 600 / 291;margin:auto}
+    #visitors .visitor-target.is-unavailable a{padding:1rem;color:var(--blue);font-size:.94rem;text-decoration:underline}
+    #visitors .visitor-target.is-unavailable img{width:auto;aspect-ratio:auto;max-height:1px;overflow:hidden}
+    @media(max-width:740px){
+      #visitors{grid-template-columns:1fr;gap:1.15rem;padding-top:2.3rem}
+      #visitors p{max-width:none;margin-top:.5rem}
+      #visitors .visitor-policy{margin-top:.4rem}
+    }
+    @media print{#visitors{display:none}}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -268,6 +285,34 @@ redirect_from:
       </details>
     </section>
 
+    {% capture visitor_embed %}{% include luo-visitor-map.html %}{% endcapture %}
+    {% if visitor_embed contains 'flagcounter.com/map/' and visitor_embed contains 'pageviews_1' %}
+    <aside id="visitors" aria-labelledby="visitors-title">
+      <div>
+        <h2 id="visitors-title">Global Visitors</h2>
+        <p>Select the map to see visits by country and region.</p>
+        <p class="visitor-policy">Flag Counter estimates location from IP addresses. <a href="https://www.flagcounter.com/privacy.html" target="_blank" rel="noopener noreferrer">Privacy policy</a></p>
+      </div>
+      <div class="visitor-target">{{ visitor_embed | strip }}</div>
+    </aside>
+    <script>
+      (() => {
+        const box = document.querySelector('#visitors .visitor-target');
+        const image = box.querySelector('a img');
+        if (!image) return;
+        const check = () => {
+          if (image.naturalWidth > 1 || box.classList.contains('is-unavailable')) return;
+          box.classList.add('is-unavailable');
+          image.closest('a').append('View visitor statistics on Flag Counter ↗');
+        };
+        if (image.complete) check();
+        else {
+          image.addEventListener('error', check, {once:true});
+          image.addEventListener('load', check, {once:true});
+        }
+      })();
+    </script>
+    {% endif %}
   </main>
 
   <footer>
