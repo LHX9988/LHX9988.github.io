@@ -1,4 +1,4 @@
-/* University and employer marks. Only the three lists with .institution-list use this layout. */
+/* University and employer marks. Only the four lists with .institution-list use this layout. */
 #experience .institution-list {
   --mark-width: 6rem;
   --mark-height: 3.85rem;
@@ -67,6 +67,8 @@
   border-radius: 50%;
   overflow: hidden;
 }
+#experience .institution-mark.is-square { border-radius: .45rem; }
+#experience .institution-mark.is-square img { padding: 0; }
 #experience .institution-mark img {
   display: block;
   width: 100%;
