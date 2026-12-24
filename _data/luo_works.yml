@@ -29,14 +29,14 @@
   selected_order: 2
 
 - title: "Diffusion models for wireless agentic AI: Progress, challenges, and perspectives"
-  authors: "Yinqiu Liu, Haoxiang Luo*, Guangyuan Liu, Dusit Niyato*, Abbas Jamalipour, Mehdi Bennis, Xianbin Wang, Zhu Han, Dong In Kim"
+  authors: "Yinqiu Liu, Haoxiang Luo*, Guangyuan Liu, Dusit Niyato, Abbas Jamalipour, Mehdi Bennis, Xianbin Wang, Zhu Han, Dong In Kim"
   venue: "AI Plus"
   year: "2026"
   type: "journal"
   url: "https://www.the-innovation.org/ai-plus/article/doi/10.59717/ipj.aiplus.2026.100022"
   award: ""
   short: "AI Plus"
-  topics: "networks"
+  topics: "networks trust"
   selected: true
   selected_order: 3
 
