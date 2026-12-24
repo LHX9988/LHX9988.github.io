@@ -85,6 +85,10 @@
   });
   [...new Set(works.map(w => w.year).filter(Boolean))].sort().reverse()
     .forEach(y => year.add(new Option(y,y)));
+  // Rank featured papers separately. Other filters keep the YAML file order.
+  const rank = w => Number(w.li.dataset.selected) || Infinity;
+  const featured = works.filter(w => w.selected).sort((a,b) => rank(a) - rank(b));
+  let displayedOrder = works;
   const batch = 10;
   let category = 'selected', subject = '', limit = batch;
   function byType(w) {
@@ -96,7 +100,12 @@
   function render(extend = false) {
     if (!extend) limit = batch;
     const words = normal(search.value).trim().split(/\s+/).filter(Boolean);
-    const matches = works.filter(w => byType(w) && (!subject || w.topics.includes(subject)) &&
+    const order = category === 'selected' ? featured : works;
+    if (displayedOrder !== order) {
+      $('#works').prepend(...order.map(w => w.li));
+      displayedOrder = order;
+    }
+    const matches = order.filter(w => byType(w) && (!subject || w.topics.includes(subject)) &&
       (!year.value || year.value === w.year) && words.every(word => w.text.includes(word)));
     const visible = new Set(matches.slice(0, limit));
     works.forEach(w => w.li.hidden = !visible.has(w));
@@ -147,7 +156,7 @@
     const before = new Set(works.filter(w => !w.li.hidden));
     limit += batch;
     render(true);
-    const first = works.find(w => !before.has(w) && !w.li.hidden);
+    const first = displayedOrder.find(w => !before.has(w) && !w.li.hidden);
     first?.li.querySelector('a, button')?.focus({preventScroll:true});
   });
   $('.pub-controls').hidden = false;

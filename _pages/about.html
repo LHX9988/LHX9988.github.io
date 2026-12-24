@@ -158,7 +158,7 @@ redirect_from:
       <!-- WORKS. Edit _data/luo_works.yml to change the list. -->
       <ol id="works" class="works">
         {% for work in site.data.luo_works %}
-        <li data-type="{{ work.type | escape }}" data-year="{{ work.year | escape }}" data-topics="{{ work.topics | escape }}"{% if work.selected %} data-selected{% endif %}>
+        <li data-type="{{ work.type | escape }}" data-year="{{ work.year | escape }}" data-topics="{{ work.topics | escape }}"{% if work.selected %} data-selected="{{ work.selected_order | escape }}"{% endif %}>
           <div class="stamp">
             <b>{% case work.type %}{% when 'review' %}Under review{% when 'book' %}Book{% when 'patent' %}Patent{% else %}{{ work.short | escape }}{% endcase %}</b>
             <span>{% if work.type == 'review' %}Preprint{% else %}{{ work.year | escape }}{% endif %}</span>
@@ -425,6 +425,6 @@ redirect_from:
     </div>
     <p id="copy-status" role="status"></p>
   </dialog>
-  <script src="./assets/luo/main.js"></script>
+  <script src="./assets/luo/main.js?v=7baaeb4e"></script>
 </body>
 </html>

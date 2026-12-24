@@ -1,7 +1,7 @@
-# 页面按此文件的先后顺序显示。新增时可复制一条，按实际信息替换字段。
+# All 和分类列表按此文件的先后顺序显示。新增时可复制一条，按实际信息替换字段。
 # type 可用 journal、conference、review、book、patent。
 # topics 用空格分隔，可选 networks、trust、energy。没有适合的分类可留空。
-# selected 为 true 时列入精选。没有链接、获奖或正式出版年份时请保留空字符串 ""。
+# selected 为 true 时列入精选。精选按 selected_order 从小到大显示，未填序号的排在最后。没有链接、获奖或正式出版年份时请保留空字符串 ""。
 # 在审预印本请填写 arXiv 的 abs 链接。标题等字段使用英文双引号，内部双引号写成反斜杠加引号。
 
 - title: "Agentic AI-Native Collaborative Task Offloading and Resource Orchestration for 6G Space–Air-Integrated Computing Power Networks"
@@ -14,6 +14,7 @@
   short: "Engineering"
   topics: "networks"
   selected: true
+  selected_order: 1
 
 - title: "AI Reasoning for Wireless Communications and Networking: A Survey and Perspectives"
   authors: "Haoxiang Luo, Yu Yan, Yanhu Bian, Wenjiao Feng, Ruichen Zhang, Yinqiu Liu, Jiacheng Wang, Gang Sun, Dusit Niyato, Hongfang Yu, Abbas Jamalipour, Shiwen Mao"
@@ -25,6 +26,19 @@
   short: "ACM CSUR"
   topics: "networks trust"
   selected: true
+  selected_order: 2
+
+- title: "Diffusion models for wireless agentic AI: Progress, challenges, and perspectives"
+  authors: "Yinqiu Liu, Haoxiang Luo*, Guangyuan Liu, Dusit Niyato*, Abbas Jamalipour, Mehdi Bennis, Xianbin Wang, Zhu Han, Dong In Kim"
+  venue: "AI Plus"
+  year: "2026"
+  type: "journal"
+  url: "https://www.the-innovation.org/ai-plus/article/doi/10.59717/ipj.aiplus.2026.100022"
+  award: ""
+  short: "AI Plus"
+  topics: "networks"
+  selected: true
+  selected_order: 3
 
 - title: "BEST: Blockchain-Enabled Sustainable Task Scheduling for Optimizing Large AI Model Workloads at the Edge"
   authors: "Haoxiang Luo, Runhua Chen, Gang Sun, Hongfang Yu, Schahram Dustdar"
@@ -35,7 +49,7 @@
   award: ""
   short: "IEEE TAI"
   topics: "trust energy"
-  selected: true
+  selected: false
 
 - title: "Agentic AI-Enabled Space-Air Integrated Computing Power Network (SAICPN) for Efficient Task Execution in 6G"
   authors: "Haoxiang Luo, Runze Zheng, Ruichen Zhang, Yinqiu Liu, Gang Sun, Hongfang Yu, Mohsen Guizani"
@@ -46,7 +60,7 @@
   award: "Best Paper Award"
   short: "IEEE IWCMC"
   topics: "networks"
-  selected: true
+  selected: false
 
 - title: "Wireless Copilot: An AI-Powered Partner for Navigating Next-Generation Wireless Complexity"
   authors: "Haoxiang Luo, Ruichen Zhang, Yinqiu Liu, Gang Sun, Hongfang Yu, Dong In Kim"
@@ -157,6 +171,7 @@
   short: "IEEE TCCN"
   topics: "trust"
   selected: true
+  selected_order: 6
 
 - title: "Wireless Blockchain Meets 6G: The Future Trustworthy and Ubiquitous Connectivity"
   authors: "Haoxiang Luo, Gang Sun, Jiacheng Wang, Hongfang Yu, Schahram Dustdar, Dusit Niyato, Zhu Han"
@@ -168,6 +183,7 @@
   short: "IEEE COMST"
   topics: "networks trust"
   selected: true
+  selected_order: 4
 
 - title: "Toward Edge General Intelligence with Multiple-Large Language Model (Multi-LLM): Architecture, Trust, and Orchestration"
   authors: "Haoxiang Luo, Yinqiu Liu, Ruichen Zhang, Jiacheng Wang, Gang Sun, Dusit Niyato, Hongfang Yu, Zehui Xiong, Xianbin Wang, Xuemin Shen"
@@ -289,6 +305,7 @@
   short: "IEEE/ACM ToN"
   topics: "networks energy"
   selected: true
+  selected_order: 5
 
 - title: "SusChain: A Sustainable Sharding Scheme for UAV Blockchain Networks"
   authors: "Jiale Chen, Haoxiang Luo*"
