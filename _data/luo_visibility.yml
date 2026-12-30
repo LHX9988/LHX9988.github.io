@@ -1,0 +1,9 @@
+# 主页显示开关。true 为显示，false 为隐藏。请勿给布尔值加引号。
+# 论文列表、导航、研究方向筛选、引用及站点地图入口。恢复时只需把下一行改为 true。
+show_publications: false
+
+# 以下两项独立控制，默认保留。
+# 首页 Google Scholar 和 ResearchGate 个人主页链接
+show_profile_links: true
+# Awards & Honors 中的 Paper awards & recognition
+show_paper_awards: true

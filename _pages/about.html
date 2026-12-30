@@ -50,8 +50,8 @@ redirect_from:
     "alternateName": "罗皓翔",
     "jobTitle": "Research Fellow",
     "affiliation": {"@type":"CollegeOrUniversity","name":"Nanyang Technological University"},
-    "alumniOf": {"@type":"CollegeOrUniversity","name":"University of Electronic Science and Technology of China"},
-    "sameAs": ["https://scholar.google.com.hk/citations?user=OA7XJacAAAAJ&hl=zh-CN","https://www.researchgate.net/profile/Haoxiang-Luo-4"]
+    "alumniOf": {"@type":"CollegeOrUniversity","name":"University of Electronic Science and Technology of China"}{% if site.data.luo_visibility.show_profile_links != false %},
+    "sameAs": ["https://scholar.google.com.hk/citations?user=OA7XJacAAAAJ&hl=zh-CN","https://www.researchgate.net/profile/Haoxiang-Luo-4"]{% endif %}
   }
   </script>
 </head>
@@ -63,7 +63,9 @@ redirect_from:
       <nav id="navigation" aria-label="Main">
         <a href="#about" aria-current="location">About</a>
         <a href="#research">Research</a>
+        {% if site.data.luo_visibility.show_publications == true %}
         <a href="#publications">Publications</a>
+        {% endif %}
         <a href="#awards">Awards</a>
         <a href="#experience">Experience</a>
         <a href="#service">Service</a>
@@ -96,12 +98,14 @@ redirect_from:
           <a href="mailto:lhx991115@163.com">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></svg>
             lhx991115@163.com</a>
+          {% if site.data.luo_visibility.show_profile_links != false %}
           <a target="_blank" rel="noopener" href="https://scholar.google.com.hk/citations?user=OA7XJacAAAAJ&amp;hl=zh-CN">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 8.8 12 3l11 5.8-11 5.7Z" fill="currentColor" stroke-width=".8"/><path d="M5 12.8v4.5q7 4.8 14 0v-4.5L12 17Z" fill="currentColor" stroke="none"/><path d="M22 10v6"/></svg>
             Google Scholar</a>
           <a target="_blank" rel="noopener" href="https://www.researchgate.net/profile/Haoxiang-Luo-4">
             <svg viewBox="0 0 24 24" aria-hidden="true" style="stroke:none;fill:currentColor"><path d="M1 5h7c3.7 0 6.2 1.7 6.2 4.6 0 2.3-1.5 3.9-4.2 4.5l4.2 5.3 2.1.5v1H12l-5-6.5H5.6v5l2.3.5v1H1v-1l1.9-.5V6.6L1 6zm4.6 1.3v6.8h1.8c2.6 0 3.9-1.3 3.9-3.5S10 6.3 7.6 6.3Z"/><path d="M23 3.5A4 4 0 0 0 15.7 6a4 4 0 0 0 7.5 2V5.7H20v1.2h1.7v1.2A2.6 2.6 0 0 1 17 6c0-2.9 3.5-4 5-1.8Z"/></svg>
             ResearchGate</a>
+          {% endif %}
         </div>
       </div>
     </section>
@@ -109,25 +113,38 @@ redirect_from:
     <!-- RESEARCH. The topic identifiers match data-topics in the bibliography. -->
     <section id="research" aria-labelledby="research-title" class="part">
       <h2 id="research-title">Research Interests</h2>
-      <div class="interests">
+      <div class="interests" style="color:var(--quiet)">
+        {% if site.data.luo_visibility.show_publications == true %}
         <a href="#publications" data-topic="networks">
+        {% else %}
+        <article data-topic="networks">
+        {% endif %}
           <div class="art"><span></span></div>
           <h3>Space–Air–Ground Networks</h3>
           <p>Sharing computing tasks across satellites, drones and ground stations.</p>
-        </a>
+        {% if site.data.luo_visibility.show_publications == true %}</a>{% else %}</article>{% endif %}
+        {% if site.data.luo_visibility.show_publications == true %}
         <a href="#publications" data-topic="trust">
+        {% else %}
+        <article data-topic="trust">
+        {% endif %}
           <div class="art"><span></span></div>
           <h3>Trustworthy Agentic AI</h3>
           <p>Verifying decisions made by teams of AI agents using blockchain consensus.</p>
-        </a>
+        {% if site.data.luo_visibility.show_publications == true %}</a>{% else %}</article>{% endif %}
+        {% if site.data.luo_visibility.show_publications == true %}
         <a href="#publications" data-topic="energy">
+        {% else %}
+        <article data-topic="energy">
+        {% endif %}
           <div class="art"><span></span></div>
           <h3>Energy-Aware Computing</h3>
           <p>Scheduling AI workloads to match the power available from the grid.</p>
-        </a>
+        {% if site.data.luo_visibility.show_publications == true %}</a>{% else %}</article>{% endif %}
       </div>
     </section>
 
+    {% if site.data.luo_visibility.show_publications == true %}
     <section id="publications" class="part" aria-labelledby="pub-heading">
       <h2 id="pub-heading">Publications</h2>
       <div class="pub-controls" hidden>
@@ -177,6 +194,7 @@ redirect_from:
       <p class="key">An asterisk (*) marks the corresponding author.</p>
     </section>
 
+    {% endif %}
     <section id="awards" class="part" aria-labelledby="awards-title">
       <h2 id="awards-title">Awards &amp; Honors</h2>
       <details open>
@@ -189,6 +207,7 @@ redirect_from:
           <li><span class="date">2024</span><div><strong>Student Travel Grant</strong>, IEEE GLOBECOM</div></li>
         </ul>
       </details>
+      {% if site.data.luo_visibility.show_paper_awards != false %}
       <details>
         <summary>Paper awards &amp; recognition</summary>
         <ul class="timeline">
@@ -200,6 +219,7 @@ redirect_from:
           <li><span class="date">ESI</span><div><strong>5 Highly Cited Papers</strong> and <strong>2 Hot Papers</strong>, Essential Science Indicators</div></li>
         </ul>
       </details>
+      {% endif %}
       <details>
         <summary>Editorial &amp; reviewing awards</summary>
         <ul class="timeline">
@@ -411,6 +431,7 @@ redirect_from:
     </div>
   </footer>
 
+  {% if site.data.luo_visibility.show_publications == true %}
   <dialog id="citation" aria-labelledby="cite-title">
     <div class="dialog-head">
       <h2 id="cite-title">Cite this work</h2>
@@ -426,6 +447,7 @@ redirect_from:
     </div>
     <p id="copy-status" role="status"></p>
   </dialog>
-  <script src="./assets/luo/main.js?v=7baaeb4e"></script>
+  {% endif %}
+  <script src="./assets/luo/main.js?v=9b2b8b82d6"></script>
 </body>
 </html>
